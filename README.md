@@ -12,4 +12,5 @@ Which weekday earns the most? Analysis with Python and DuckDB.
 ```bash
 curl -O https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2026-01.parquet
 uv run main.py
+uv run weather.py
 ```
