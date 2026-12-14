@@ -14,3 +14,8 @@ curl -O https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2026-01.
 uv run main.py
 uv run weather.py
 ```
+## Orchestration
+- Tool: Airflow
+- Order: main.py runs first, then weather.py
+- Retries for weather.py: 2 times, 10 seconds apart
+- Schedule: every day at 07:00 (Asia/Bangkok time)
